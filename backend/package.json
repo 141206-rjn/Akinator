@@ -1,0 +1,20 @@
+{
+  "name": "akinator-backend",
+  "version": "1.0.0",
+  "description": "College Mini-Project: Akinator-style Character Guessing Engine demonstrating DSA, DBMS, and DSBD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js"
+  },
+  "keywords": ["akinator", "dsa", "dbms", "dsbd", "shannon-entropy", "decision-tree"],
+  "author": "Antigravity Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.9.7"
+  }
+}

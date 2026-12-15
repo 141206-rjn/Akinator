@@ -1,0 +1,24 @@
+{
+  "name": "akinator-mini-project",
+  "version": "1.0.0",
+  "description": "College Mini-Project: Akinator-style Character Guessing Engine demonstrating DSA, DBMS, and DSBD concepts",
+  "keywords": [
+    "akinator",
+    "dsa",
+    "dbms",
+    "dsbd",
+    "shannon-entropy",
+    "decision-tree",
+    "mysql"
+  ],
+  "license": "MIT",
+  "author": "Antigravity Engineering",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "seed": "cd backend && npm run seed",
+    "start": "echo 'Run backend: cd backend && npm start | Run frontend: cd frontend && npm run dev'"
+  }
+}
